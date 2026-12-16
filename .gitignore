@@ -1,0 +1,14 @@
+# Unreal Engine : fichiers générés, à ne pas versionner
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
